@@ -1,4 +1,4 @@
-# DevPilot AI
+# CodeClawAI
 
 I built DevPilot AI as a Bun + TypeScript based AI developer assistant that works in both CLI and Telegram modes. It helps with codebase Q&A, step-by-step planning, and controlled code changes through an approval flow before applying edits.
 
